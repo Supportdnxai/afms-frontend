@@ -1,0 +1,96 @@
+/* MAIN PAGE */
+.application-page {
+  min-height: calc(100vh - 100px);
+  background: linear-gradient(to bottom right, #f9fff3, #e6f4e7);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 15px;
+}
+
+/* CARD */
+.application-card {
+  padding: 30px 20px;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 16px;
+  border-top: 6px solid #1b5e20;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* TITLE */
+.form-title {
+  text-align: center;
+  font-weight: 700;
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+/* PPB SEARCH */
+.ppb-search {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.mui-btn,
+.mui-submit-btn {
+  background-color: #1b5e20 !important;
+  padding: 12px !important;
+  font-weight: 600 !important;
+}
+
+.mui-btn:hover,
+.mui-submit-btn:hover {
+  background-color: #2e7d32 !important;
+}
+
+/* OTP SECTION */
+.otp-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* STATUS MSG */
+.status-msg {
+  color: #1b5e20;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+/* ------------------------------ */
+/* MOBILE RESPONSIVE DESIGN HERE */
+/* ------------------------------ */
+@media (max-width: 768px) {
+  .application-card {
+    padding: 20px 15px;
+  }
+
+  .ppb-search {
+    flex-direction: column;
+  }
+
+  .ppb-search button {
+    width: 100%;
+  }
+
+  .form-grid {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 500px) {
+  .form-title {
+    font-size: 1.4rem;
+  }
+
+  .application-page {
+    padding: 15px 10px;
+  }
+
+  .application-card {
+    padding: 18px 12px;
+  }
+}

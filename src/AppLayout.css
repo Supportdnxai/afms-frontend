@@ -1,0 +1,147 @@
+.app-root {
+  display: flex;
+  height: 100vh;
+  background-color: #fefdf8;
+  overflow: hidden;
+}
+
+/* === Drawer === */
+.MuiDrawer-paper {
+  width: 240px !important;
+  flex-shrink: 0;
+  background-color: #ffffff;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.08);
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: width 0.3s ease-in-out !important;
+  z-index: 1200; /* below AppBar */
+}
+
+.MuiDrawer-paper.collapsed {
+  width: 70px !important;
+}
+
+/* === Sidebar Menu === */
+.sidebar-menu {
+  flex-grow: 1;
+  padding-top: 20px;
+}
+
+.menu-item {
+  padding: 12px 18px;
+  color: #333;
+  border-radius: 6px;
+  margin: 5px 10px;
+  transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+  background-color: #f3f7f3;
+  color: #2e7d32;
+}
+
+/* === Sidebar Footer (User Info + Logout) === */
+.sidebar-footer {
+  padding: 15px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+}
+
+.user-name {
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.user-phone {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d32f2f;
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #fdeaea;
+}
+
+/* === AppBar / Header === */
+.MuiAppBar-root {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+/* === Main Content Area === */
+.app-content {
+  flex-grow: 1;
+  width: calc(100% - 240px);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background-color: #fefdf8;
+  transition: width 0.3s ease-in-out;
+}
+
+.app-content.collapsed {
+  width: calc(100% - 70px);
+}
+
+/* Adds space under the header (AppBar) */
+.app-content .MuiToolbar-root {
+  min-height: 64px; /* default AppBar height */
+}
+
+/* === Outlet === */
+.app-outlet {
+  padding: 25px;
+  flex-grow: 1;
+  overflow-y: auto;
+  background-color: #fefdf8;
+  box-sizing: border-box;
+}
+
+/* === Mobile / Responsive === */
+@media (max-width: 768px) {
+  .MuiDrawer-paper {
+    width: 220px !important;
+  }
+
+  .MuiDrawer-paper.collapsed {
+    width: 0 !important;
+  }
+
+  .app-content,
+  .app-content.collapsed {
+    width: 100%;
+  }
+
+  .app-outlet {
+    padding: 15px;
+  }
+
+  .user-details {
+    display: none;
+  }
+}

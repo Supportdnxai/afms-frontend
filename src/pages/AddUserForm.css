@@ -1,0 +1,181 @@
+/* ---------- PAGE BACKGROUND ---------- */
+.form-login-theme {
+  min-height: 100vh;
+  background: #f2f4f8;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "Roboto", sans-serif;
+}
+
+/* ---------- CONTAINER CARD ---------- */
+.form-card {
+  width: 100%;
+  max-width: 750px;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.form-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ---------- SEARCH SECTION ---------- */
+.search-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-section input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+  outline: none;
+}
+
+.search-section input:focus {
+  border-color: #1565c0;
+}
+
+.search-section button {
+  padding: 12px 18px;
+  background-color: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-section button:hover {
+  background-color: #0d47a1;
+}
+
+.add-btn {
+  background-color: #2e7d32 !important;
+}
+
+.add-btn:hover {
+  background-color: #1b5e20 !important;
+}
+
+/* ---------- DEALER DETAILS ---------- */
+.dealer-details {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 15px;
+  border-left: 5px solid #1565c0;
+}
+
+.dealer-details h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: #1565c0;
+}
+
+.dealer-details p {
+  margin: 6px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.action-buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.action-buttons button {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #1565c0;
+  color: white;
+  font-weight: 600;
+}
+
+.action-buttons button:hover {
+  background: #0d47a1;
+}
+
+.delete-btn {
+  background: #c62828 !important;
+}
+
+.delete-btn:hover {
+  background: #8e0000 !important;
+}
+
+/* ---------- ADD / EDIT FORM ---------- */
+.add-edit-form {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+}
+
+.add-edit-form h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.add-edit-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: 1px solid #cccccc;
+}
+
+.add-edit-form input:focus {
+  border-color: #2e7d32;
+  outline: none;
+}
+
+.add-edit-form button {
+  width: 100%;
+  padding: 14px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.add-edit-form button:hover {
+  background: #1b5e20;
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media (max-width: 600px) {
+  .search-section {
+    flex-direction: column;
+  }
+
+  .search-section button {
+    width: 100%;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}

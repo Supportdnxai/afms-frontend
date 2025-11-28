@@ -1,0 +1,11 @@
+{
+  "appId": "com.fertilizer.app",
+  "appName": "Agriculture Fertilizer Monitoring System",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}

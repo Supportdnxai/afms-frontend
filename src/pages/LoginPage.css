@@ -1,0 +1,140 @@
+/* Layout */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fafbf7;
+}
+
+/* Card */
+.login-card {
+  background: #ffffff;
+  padding: 28px 24px;
+  width: 90%;
+  max-width: 340px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.09);
+  text-align: center;
+}
+
+/* Shake animation */
+.login-card.shake {
+  animation: shake 0.4s ease;
+}
+@keyframes shake {
+  0% { transform: translateX(0);}
+  25% { transform: translateX(-6px);}
+  50% { transform: translateX(6px);}
+  75% { transform: translateX(-6px);}
+  100% { transform: translateX(0);}
+}
+
+/* Logo */
+.login-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+/* Title */
+.login-card h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1b5e20;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* FIXED INPUT WIDTH */
+.input-group input {
+  width: 100%;
+  max-width: 260px;  /* 👈 Properly controlled size */
+  margin: 0 auto; /* 👈 Centers within card */
+  padding: 10px;
+  font-size: 0.95rem;
+  border: 1px solid #b9c6b9;
+  border-radius: 10px;
+  background: #fafafa;
+  outline: none;
+  box-sizing: border-box;
+}
+.input-group input:focus {
+  border-color: #2e7d32;
+}
+
+/* Buttons */
+.input-group button,
+.otp-buttons button {
+  width: 100%;
+  max-width: 260px; /* 👈 Matching input width */
+  margin: 0 auto;
+  padding: 11px;
+  background: #2e7d32;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s;
+}
+
+.input-group button:hover:not(:disabled),
+.otp-buttons button:hover:not(:disabled) {
+  background: #1b5e20;
+}
+
+.input-group button:disabled,
+.otp-buttons button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* OTP Buttons Row */
+.otp-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Loading Spinner */
+.loader {
+  border: 3px solid #ffffff;
+  border-top: 3px solid #1b5e20;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  100% { transform: rotate(360deg);}
+}
+
+/* Message */
+.message {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #d32f2f;
+}
+
+/* Mobile */
+@media (max-width: 380px) {
+  .login-card {
+    max-width: 300px;
+    padding: 22px;
+  }
+  .input-group input,
+  .otp-buttons button,
+  .input-group button {
+    max-width: 240px;
+  }
+}

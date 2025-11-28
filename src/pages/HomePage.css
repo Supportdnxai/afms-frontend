@@ -1,0 +1,187 @@
+.homepage-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fefdf8;
+  padding: 0;
+  width: 100%;
+  min-height: calc(100vh - 64px); /* adjusts for AppBar */
+  box-sizing: border-box;
+}
+
+/* === Top 3 Images Row === */
+/* .image-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 15px 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.image-row img {
+  width: 30%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.image-row img:hover {
+  transform: scale(1.05);
+} */
+
+/* === Top 3 Images Row (Edge-aligned and smaller) === */
+.image-row {
+  display: flex;
+  justify-content: space-between; /* spreads images to edges */
+  align-items: center;
+  width: 95%; /* small margin from sides */
+  margin: -10px auto 10px; /* moved up and slightly spaced from slider */
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.image-row img {
+  width: 130px;  /* smaller size */
+  height: 130px;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Center logo styling */
+.image-row img:nth-child(2) {
+  border-radius: 50%;
+  width: 110px;
+  height: 110px;
+  border: 3px solid #2e7d32;
+  background-color: #fefdf8;
+}
+
+.image-row img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* === Mobile Responsive === */
+@media (max-width: 768px) {
+  .image-row {
+    width: 100%;
+    justify-content: space-around;
+    margin-top: -5px;
+    padding: 8px 10px;
+  }
+
+  .image-row img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .image-row img:nth-child(2) {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+.center-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(46, 125, 50, 0.3);
+}
+
+/* === Slider Section === */
+.slider-section {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+  border-radius: 8px;
+}
+
+.slider-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(46, 125, 50, 0.8);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* === District Info Section === */
+.district-info {
+  max-width: 900px;
+  text-align: center;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  color: #2e7d32;
+}
+
+.district-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #1b5e20;
+}
+
+.district-info p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* === Mobile Responsive === */
+@media (max-width: 768px) {
+  .image-row img {
+    width: 28%;
+    max-width: 100px;
+  }
+
+  .center-logo {
+    width: 90px;
+    height: 90px;
+  }
+
+  .slider-section {
+    height: 250px;
+  }
+
+  .slider-overlay {
+    font-size: 1rem;
+    padding: 8px 14px;
+  }
+
+  .district-info {
+    margin: 20px 10px;
+    padding: 15px;
+  }
+
+  .district-info h2 {
+    font-size: 1.4rem;
+  }
+
+  .district-info p {
+    font-size: 0.9rem;
+  }
+}

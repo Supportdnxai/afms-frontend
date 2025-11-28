@@ -1,0 +1,142 @@
+/* =========================================================
+   REPORTS PAGE – RESPONSIVE STYLES
+   ========================================================= */
+
+/* --- Wrapper --- */
+.report-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #e8f0e8;
+  background: #ffffff;
+
+  /* Enable horizontal scroll on small screens */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* --- Table --- */
+.report-table {
+  width: 100%;
+  min-width: 650px; /* prevents column squish on mobile */
+  border-collapse: collapse;
+  font-family: "Inter", "Roboto", sans-serif;
+  font-size: 0.95rem;
+}
+
+.report-table thead {
+  background: #f3f7f3;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.report-table th {
+  padding: 10px 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #2e7d32;
+  border-bottom: 2px solid #e6efe6;
+  white-space: nowrap;
+}
+
+.report-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f1f1f1;
+  color: #333;
+  white-space: nowrap;
+}
+
+.report-table tbody tr:hover {
+  background: #fbfff9;
+}
+
+/* --- CHARTS RESPONSIVENESS --- */
+.recharts-responsive-container {
+  min-height: 240px;
+}
+
+/* =========================================================
+   EXTRA MOBILE / TABLET RESPONSIVE BEHAVIOR
+   ========================================================= */
+
+@media (max-width: 1200px) {
+  .report-table {
+    min-width: 700px;
+  }
+}
+
+@media (max-width: 992px) {
+  .report-table {
+    min-width: 800px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .report-table {
+    min-width: 900px;
+  }
+
+  .report-table th,
+  .report-table td {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .report-section-title {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .report-table {
+    min-width: 1000px;
+  }
+
+  .export-buttons {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .filters-row {
+    flex-direction: column !important;
+  }
+
+  .filters-row > div {
+    width: 100% !important;
+  }
+
+  .page-controls {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .report-table th,
+  .report-table td {
+    font-size: 0.8rem;
+    padding: 6px 8px;
+  }
+
+  .recharts-responsive-container {
+    min-height: 200px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+  .report-table {
+    min-width: 1100px;
+  }
+
+  .recharts-responsive-container {
+    min-height: 180px;
+  }
+
+  .report-table th,
+  .report-table td {
+    font-size: 0.75rem;
+  }
+}
